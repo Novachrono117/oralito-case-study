@@ -1,0 +1,38 @@
+# --- Secrets / environment -------------------------------------------------
+.env
+.env.*
+!.env.example
+
+# --- Dependencies / build artifacts ---------------------------------------
+node_modules/
+dist/
+build/
+coverage/
+
+# --- Python ----------------------------------------------------------------
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# --- Editors / IDEs --------------------------------------------------------
+.idea/
+.vscode/
+*.swp
+
+# --- Logs ------------------------------------------------------------------
+*.log
+
+# --- Keys / credentials ----------------------------------------------------
+*.pem
+*.key
+credentials.json
+secrets.json
+
+# --- OS --------------------------------------------------------------------
+.DS_Store
+Thumbs.db
+
+# --- Private local artifacts ----------------------------------------------
+reports/private/
+assets/private/
