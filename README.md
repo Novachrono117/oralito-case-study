@@ -51,19 +51,30 @@ At a high level, my contributions include:
 - Analyzing user needs and translating them into functionality.
 - Presenting and representing the product.
 
-## Technical areas
+## What I built
 
-General areas I've worked across (no internal libraries, services, or
-components are disclosed):
+- **Speech-analysis engine** — ASR with word-level timing and energy-based pause
+  detection, wired into the training and improvisation flows.
+- **RAG pipeline** — LangChain, embeddings, Chroma and FAISS over a proprietary
+  corpus, fed by a crawling and PDF-processing pipeline, with the vector index
+  running inside the production container.
+- **LLM client** — multi-provider (OpenAI-compatible, Azure OpenAI, Ollama), JSON
+  output with tolerant extraction, and a time budget per call covered by tests.
+- **LGPD compliance** — terms, consent, account deletion and hardening, with
+  end-to-end tests over those flows.
+- **CI** — GitHub Actions running tests on every push and pull request, and Docker
+  images built and published automatically.
 
-- Full-stack development
-- AI integration
-- Web applications
-- Linux infrastructure
-- VPS deployment
-- Product development
-- Data-driven features
-- Information retrieval concepts
+I co-lead the end-to-end build with the other founders; the items above are the
+parts I built.
+
+## Stack
+
+Python · FastAPI · SQLAlchemy · React (JavaScript) · PostgreSQL · MongoDB · Redis ·
+LangChain · Chroma · FAISS · Docker Compose · Nginx · Caddy · GitHub Actions · Linux VPS
+
+Only publicly known technologies are listed. Source code, internal architecture,
+user data and business metrics stay private.
 
 ## Challenges and learnings
 
